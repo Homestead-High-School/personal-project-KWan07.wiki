@@ -1,4 +1,7 @@
+### Week 1
 Day 1 - Intro to graphs ([GeeksForGeeks](https://www.geeksforgeeks.org/graph-data-structure-and-algorithms/))  
 Day 2 - Gone  
-Day 3 - Intro graphs in stocks ([ResearchGate](https://www.researchgate.net/publication/330870559_The_Applications_of_Graph_Theory_to_Investing))([ScholarWorks](https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=1692&context=etd_projects))([UA](https://evoq-eval.siam.org/Portals/0/Publications/SIURO/Volume%2010/Analysis_Equity_Markets_A_Graph_Theory_Approach.pdf))
+Day 3 - Intro graphs in stocks ([ResearchGate](https://www.researchgate.net/publication/330870559_The_Applications_of_Graph_Theory_to_Investing))([ScholarWorks](https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=1692&context=etd_projects))([UA](https://evoq-eval.siam.org/Portals/0/Publications/SIURO/Volume%2010/Analysis_Equity_Markets_A_Graph_Theory_Approach.pdf))  
 Day 4 - Start to set up stock API ([AlphaVantage](https://www.alphavantage.co/documentation/))([Wrapper](https://github.com/crazzyghost/stockmonitor))  
+Day 5 - Gone  
+### Week 2
