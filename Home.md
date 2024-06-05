@@ -5,8 +5,14 @@ Day 3 - Intro graphs in stocks ([ResearchGate](https://www.researchgate.net/publ
 Day 4 - Start to set up stock API ([AlphaVantage](https://www.alphavantage.co/documentation/))([Wrapper](https://github.com/crazzyghost/stockmonitor))  
 Day 5 - Gone  
 ### Week 2
-Day 6 - Read through Stock AI ([AlphaVantage](https://www.alphavantage.co/stock-prediction-deep-neural-networks-lstm/))
-Day 7 - Gone
-Day 8 - Create chess classes and add constructors and basic methods
-Day 9 - 
-Day 10 - 
+Day 6 - Read through Stock AI ([AlphaVantage](https://www.alphavantage.co/stock-prediction-deep-neural-networks-lstm/))  
+Day 7 - Gone  
+Day 8 - Create chess classes and add constructors and basic methods  
+Day 9 - Create piece movement methods  
+Day 10 - Create castling logic  
+### Week 3
+Day 11 - No School  
+Day 12 - Follow tutorial for graphics and user interaction ([YouTube](https://youtu.be/jzCxywhTAUI?si=mYEvw3XY3gzrt2LW))  
+Day 13 - Follow tutorial for graphics and user interaction ([YouTube](https://youtu.be/jzCxywhTAUI?si=mYEvw3XY3gzrt2LW))  
+Day 14 - Create en passant and promotion logic  
+Day 15 - 
