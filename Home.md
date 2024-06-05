@@ -15,4 +15,4 @@ Day 11 - No School
 Day 12 - Follow tutorial for graphics and user interaction ([YouTube](https://youtu.be/jzCxywhTAUI?si=mYEvw3XY3gzrt2LW))  
 Day 13 - Follow tutorial for graphics and user interaction ([YouTube](https://youtu.be/jzCxywhTAUI?si=mYEvw3XY3gzrt2LW))  
 Day 14 - Create en passant and promotion logic  
-Day 15 - 
+Day 15 - Create check and illegal move logic
